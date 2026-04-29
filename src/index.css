@@ -1,0 +1,21 @@
+:root {
+  --primary-blue: #0a2540;
+  --accent-blue: #004a99;
+  --success-green: #2e7d32;
+  --admin-red: #c62828;
+  --bg-light: #f6f9fc;
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--primary-blue);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
